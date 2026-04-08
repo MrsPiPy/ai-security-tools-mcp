@@ -1,0 +1,4 @@
+tavily
+mcp
+seleniumbase
+playwright
